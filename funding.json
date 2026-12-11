@@ -6,7 +6,7 @@
     "role": "steward",
     "name": "Mantequilla Soft",
     "email": "menoecua@gmail.com",
-    "description": "Mantequilla Soft is a small team building and running open-source social and video infrastructure on the Hive blockchain. We maintain 3Speak (a video platform where creators own their channel), Snapie (short-form posts, chat and live audio rooms), and the shared services behind them: upload and encoding, 50+ TB of video storage, image fallback, and moderation tooling. Everything ships under the MIT license. Our platforms do not track users, so we report public on-chain activity and server totals instead of personal analytics.",
+    "description": "Mantequilla Soft is a small team building and running open-source social and video infrastructure on the Hive blockchain. We maintain 3Speak (a video platform where creators own their channel), Snapie (short-form posts, chat and live audio rooms) and its HiveSnaps mobile app on iOS and Android, and the shared services behind them: upload and encoding, 50+ TB of video storage, image fallback, and moderation tooling. Everything ships under the MIT license. Our platforms do not track users, so we report public on-chain activity and server totals instead of personal analytics.",
     "webpageUrl": {
       "url": "https://github.com/Mantequilla-Soft"
     }
@@ -22,8 +22,16 @@
       "repositoryUrl": {
         "url": "https://github.com/Mantequilla-Soft/new-3speak-tv"
       },
-      "licenses": ["spdx:MIT"],
-      "tags": ["video", "social-media", "decentralized", "blockchain", "web"]
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "video",
+        "social-media",
+        "decentralized",
+        "blockchain",
+        "web"
+      ]
     },
     {
       "guid": "snapie",
@@ -35,8 +43,38 @@
       "repositoryUrl": {
         "url": "https://github.com/Mantequilla-Soft/snapie-io"
       },
-      "licenses": ["spdx:MIT"],
-      "tags": ["social-media", "chat", "decentralized", "blockchain", "web"]
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "social-media",
+        "chat",
+        "decentralized",
+        "blockchain",
+        "web"
+      ]
+    },
+    {
+      "guid": "hivesnaps",
+      "name": "HiveSnaps",
+      "description": "Mobile app for Snaps, short-form posts on Hive, published on the Apple App Store (https://apps.apple.com/us/app/hive-snaps/id6748106413) and Google Play (https://play.google.com/store/apps/details?id=com.menobass.hivesnaps). Built with React Native and Expo; posts are stored on-chain and private keys stay on the device in secure storage.",
+      "webpageUrl": {
+        "url": "https://github.com/Mantequilla-Soft/hivesnaps"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Mantequilla-Soft/hivesnaps"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "social-media",
+        "mobile",
+        "ios",
+        "android",
+        "decentralized",
+        "blockchain"
+      ]
     },
     {
       "guid": "3speak-infrastructure",
@@ -48,8 +86,15 @@
       "repositoryUrl": {
         "url": "https://github.com/Mantequilla-Soft/3speak-gateway-aid"
       },
-      "licenses": ["spdx:MIT"],
-      "tags": ["infrastructure", "video", "ipfs", "storage"]
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "infrastructure",
+        "video",
+        "ipfs",
+        "storage"
+      ]
     }
   ],
   "funding": {
@@ -69,7 +114,9 @@
         "amount": 50000,
         "currency": "USD",
         "frequency": "yearly",
-        "channels": ["bank"]
+        "channels": [
+          "bank"
+        ]
       },
       {
         "guid": "any-amount",
@@ -79,7 +126,9 @@
         "amount": 0,
         "currency": "USD",
         "frequency": "one-time",
-        "channels": ["bank"]
+        "channels": [
+          "bank"
+        ]
       }
     ]
   }
