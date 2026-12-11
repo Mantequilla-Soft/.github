@@ -1,0 +1,86 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "group",
+    "role": "steward",
+    "name": "Mantequilla Soft",
+    "email": "menoecua@gmail.com",
+    "description": "Mantequilla Soft is a small team building and running open-source social and video infrastructure on the Hive blockchain. We maintain 3Speak (a video platform where creators own their channel), Snapie (short-form posts, chat and live audio rooms), and the shared services behind them: upload and encoding, 50+ TB of video storage, image fallback, and moderation tooling. Everything ships under the MIT license. Our platforms do not track users, so we report public on-chain activity and server totals instead of personal analytics.",
+    "webpageUrl": {
+      "url": "https://github.com/Mantequilla-Soft"
+    }
+  },
+  "projects": [
+    {
+      "guid": "3speak",
+      "name": "3Speak",
+      "description": "Video platform on Hive where creators own their channel and viewers earn: videos, Shorts, audio and live streaming. From June to November 2026 it published about 2,000 to 2,400 videos a month (over a third of them Shorts) from about 400 creators a month, with 1,000+ distinct creators over the six months and 2,000 to 3,000 concurrent users at peak hours. Includes the web frontend and the backend API for ranked feeds, search, podcasts, creator stats and notifications.",
+      "webpageUrl": {
+        "url": "https://3speak.tv"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Mantequilla-Soft/new-3speak-tv"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["video", "social-media", "decentralized", "blockchain", "web"]
+    },
+    {
+      "guid": "snapie",
+      "name": "Snapie",
+      "description": "Hive-native social app: short-form Snaps, blog feeds, community discovery, OpenPods live audio hangouts, and real-time chat with channels, DMs and groups. Its web and mobile apps upload video through the shared 3Speak pipeline.",
+      "webpageUrl": {
+        "url": "https://snapie.io"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Mantequilla-Soft/snapie-io"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["social-media", "chat", "decentralized", "blockchain", "web"]
+    },
+    {
+      "guid": "3speak-infrastructure",
+      "name": "3Speak shared video infrastructure",
+      "description": "The upload, encoding and storage pipeline behind video on Hive, now hosting 50+ TB and growing. It serves the wider ecosystem, not only our own apps: from June to November 2026, 13 Hive apps uploaded through it, including Ecency (about 2,800 uploads from 380 creators), Snapie, Actifit and BlockTunes. It also covers IPFS supernode administration, encoder monitoring and gateway fallback, the image fallback service, and the content checker used for moderation.",
+      "webpageUrl": {
+        "url": "https://github.com/Mantequilla-Soft"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Mantequilla-Soft/3speak-gateway-aid"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["infrastructure", "video", "ipfs", "storage"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "description": "Wire transfer to the bank account of Mantequilla Soft's lead maintainer, who receives funds on behalf of the team. Details shared on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "core-maintenance",
+        "status": "active",
+        "name": "Core maintenance and hosting",
+        "description": "One year of maintenance for 3Speak, Snapie and the shared video infrastructure: security fixes, dependency upkeep, moderation tooling, and part of the server, 50+ TB storage and encoding costs.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank"]
+      },
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support in any amount",
+        "description": "One-off contributions of any size toward hosting and maintenance.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["bank"]
+      }
+    ]
+  }
+}
